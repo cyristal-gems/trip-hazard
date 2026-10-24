@@ -27,7 +27,7 @@
 ---
 
 ## 🎯 Play The Game
-👉 [Trip Hazard: The Game](https://cyrisjoseph.dev/trip-hazard)
+👉 [Trip Hazard: The Game](https://playtriphazard.vercel.app/)
 
 ---
 
