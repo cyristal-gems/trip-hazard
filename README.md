@@ -34,18 +34,3 @@
 ## 🔗 Connect
 - **LinkedIn:** [linkedin.com/in/cyristalj](https://www.linkedin.com/in/cyristalj/)  
 - **GitHub:** [github.com/cyristal-gems](https://github.com/cyristal-gems)
-
-
-## Deploy on Vercel
-
-Import `cyristal-gems/trip-hazard` into Vercel as a new project.
-
-- Framework preset: **Other**
-- Root directory: repository root (`./`)
-- Build command: empty (no build step)
-- Install command: empty (no dependencies)
-- Output directory: `.`
-
-These settings are saved in `vercel.json`. Deploy, then use the assigned production URL to update the Play The Game link above and the repository About website. No environment variables are needed. Future pushes to the connected production branch deploy automatically.
-
-The favicon is a pixel duck matching the game, with SVG, ICO, and Apple touch versions.
