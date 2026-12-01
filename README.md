@@ -27,10 +27,11 @@
 ---
 
 ## 🎯 Play The Game
-👉 [Trip Hazard: The Game](https://playtriphazard.vercel.app/)
+👉 [Trip Hazard: The Game](https://playtriphazard.vercel.app)
 
 ---
 
 ## 🔗 Connect
 - **LinkedIn:** [linkedin.com/in/cyristalj](https://www.linkedin.com/in/cyristalj/)  
 - **GitHub:** [github.com/cyristal-gems](https://github.com/cyristal-gems)
+
