@@ -21,10 +21,11 @@
 ---
 
 ## 🧰 Tech Stack
-- **HTML** — Organizes the game’s title, play area, score display, buttons, and control instructions.
-- **CSS** — Applies the four-color appearance, styles the buttons and score display, and adjusts the layout for different screen sizes.
-- **JavaScript** — Handles jumping, ducking, faster falling, scoring, increasing speed, obstacle spacing, collisions, pausing, restarting, day and night changes, and saving your best score in the browser.
-- **Canvas API** — Draws the duck, cacti, birds, clouds, sun, moon, stars, and scrolling ground with sharp pixel shapes using the same four colors in daylight and at night.
+- **HTML** — Organizes the game’s title, play area, score display, start and pause buttons, and keyboard instructions.
+- **CSS** — Styles the four-color day and night themes and makes the game fill the desktop browser window while fitting smaller screens.
+- **JavaScript** — Controls jumping, ducking, obstacle appearances, increasing difficulty, scoring, collisions, pausing, restarting, and the day and night cycle.
+- **Canvas API** — Draws and animates the pixel duck, cacti, birds, clouds, sun, moon, stars, and moving ground.
+- **LocalStorage** — Saves your best score in your browser so it remains available when you return.
 
 ---
 
