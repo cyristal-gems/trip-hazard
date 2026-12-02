@@ -8,7 +8,6 @@
 - Hold **↓** or the Duck button to crouch beneath birds, or press it in the air to drop faster.
 - Press **P** or click the pause button to pause or resume; switching away from the game also pauses it.
 - After a game over, press **Space**, **↑**, or **Enter**, or click **Try again** to restart.
-- On a touchscreen, tap the play area to jump or use the Jump and Duck buttons.
 
 ---
 
